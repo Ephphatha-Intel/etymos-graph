@@ -8,7 +8,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: ephphatha-intel.github.io/etymos-graph
   ignorePatterns:
     - private
     - templates
