@@ -6,6 +6,11 @@ tags:
 
 ## Executive Summary
 
+> [!info] Post-General FEC Filing Update (Coverage 01/02/2026–11/23/2026; Logged Dec 18, 2026)
+> - **American Priorities (`C00932723`):** **$8,387,777.43** total gross receipts ($8,200,110.83 itemized individual, $5,460.00 unitemized [0.0651%]), **$8,373,621.29** total disbursements ($8,100,667.58 independent expenditures, $183,249.22 refunds, $89,704.49 operating), **$14,156.14** ending cash on hand (COH).
+> - **Fig and Olive Action PAC (`C00932715`):** **$25,048.00** receipts, **$18,998.36** spent, **$6,049.64** ending COH.
+> - *Note:* The **$7,724,833.12** itemized donor analysis below reflects the Q3 snapshot through Sept. 30, 2026.
+
 [[index|American Priorities PAC]] (`C00932723`) is a Wilmington, Delaware-registered Super PAC formed on **January 2, 2026** that raised **$7,724,833.12** in itemized 2026 receipts—principally deployed into Democratic primary media buys, most notably supporting **[[Nida Allam]]** in North Carolina's 4th Congressional District (`NC-04`) via Huntingdon Valley, Pennsylvania media buyer **[[LC Media]]**.
 
 Cross-referencing Federal Election Commission (FEC) filings, [[Texas Ethics Commission]] (TEC) disclosures, New York Department of State (NY DOS) corporate registries, IRS Exempt Organization records, SEC EDGAR filings, and federal court dockets establishes four core structural findings:
