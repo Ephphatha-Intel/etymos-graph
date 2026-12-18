@@ -8,39 +8,42 @@ tags:
 
 **Total Non-Memo Itemized Receipts:** **$7,724,833.12** across **83 transactions** (**56 contributor rows**)
 
+> [!info] Post-General FEC Summary Note (01/02/2026–11/23/2026)
+> The 56-row / 83-transaction table below (**$7,724,833.12**) is the Q3 itemized Schedule A snapshot (`01/02/2026–09/30/2026`), while the Post-General FEC summary (`01/02/2026–11/23/2026`) reports **$8,387,777.43** total gross receipts (**$8,200,110.83** itemized individual, **$50,000.00** other committees, **$132,206.60** operating offsets, **$5,460.00** unitemized).
+
 | Rank | Contributor Name | Type | City, State | Employer | Occupation | Txns | Total USD | First Date | Last Date |
 | :---: | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | 1 | `WAQAS, MOHAMMAD` | IND | New York, NY | Showcase Commerce Inc. | CEO | 2 | $1,050,000.00 | 2026-02-17 | 2026-04-17 |
 | 2 | `HASAN, OMER` | IND | Redwood City, CA | N/A | Retired | 1 | $1,000,000.00 | 2026-01-16 | 2026-01-16 |
 | 3 | `MAHROUQ, HUSSAIN` | IND | Arlington, TX | MEI Group | CEO | 10 | $925,000.00 | 2026-01-16 | 2026-09-29 |
-| 4 | `FIG AND OLIVE ACTION` | ORG | Wilmington, DE | — | — | 2 | $620,000.00 | 2026-07-13 | 2026-07-17 |
-| 5 | `AHMED, AFAQ` | IND | Atherton, CA | Self-Employed | Investor | 1 | $500,000.00 | 2026-01-23 | 2026-01-23 |
-| 6 | `MOKHTARZADA, IDRIS` | IND | Washington, DC | Rocket Money | Founder & CTO | 2 | $400,000.00 | 2026-04-27 | 2026-04-28 |
-| 7 | `BARGHOUTI, NASSER` | IND | Dallas, TX | N/A | Retired | 3 | $275,000.00 | 2026-04-22 | 2026-06-16 |
-| 8 | `MOKHTARZADA, HAROON` | IND | Silver Spring, MD | Rocket Money | CEO | 3 | $250,000.00 | 2026-04-30 | 2026-07-21 |
-| 9 | `KHAN, NAZAR` | IND | Minneapolis, MN | TeraWulf | Co-Founder | 2 | $250,000.00 | 2026-03-03 | 2026-05-01 |
-| 10 | `AL SAWALHI, HEIAM JALAL` | IND | Brookline, MA | N/A | Not Employed | 1 | $200,000.00 | 2026-09-28 | 2026-09-28 |
-| 11 | `SALAMA, BOTHAINA` | IND | Los Altos, CA | N/A | Not Employed | 3 | $170,000.00 | 2026-02-10 | 2026-08-10 |
-| 12 | `HASAN, TALAT` | IND | Saratoga, CA | N/A | Retired | 3 | $168,000.00 | 2026-01-26 | 2026-08-10 |
-| 13 | `JAMIL, MEHAK` | IND | Albany, NY | N/A | Retired | 1 | $150,000.00 | 2026-05-01 | 2026-05-01 |
-| 14 | `ALI, MOIZ` | IND | Irving, TX | Self-Employed | Investor | 1 | $150,000.00 | 2026-03-10 | 2026-03-10 |
-| 15 | `SULEIMAN, FADI HASAN` | IND | Columbus, OH | Self-Employed | Real Estate | 1 | $150,000.00 | 2026-09-25 | 2026-09-25 |
-| 16 | `NATHOO, AMIR` *(entry 1)* | IND | San Francisco, CA | Outschool, Inc | CEO | 2 | $125,000.00 | 2026-08-13 | 2026-08-23 |
-| 17 | `DAVOODI, MOHAMMED MAHDI` | IND | Venice, CA | Soteri | CEO | 2 | $125,000.00 | 2026-06-12 | 2026-08-10 |
-| 18 | `RUSSO, ROBERT` | IND | San Jose, CA | N/A | Retired | 1 | $100,000.00 | 2026-07-14 | 2026-07-14 |
-| 19 | `BRENNAN, GREGORY` | IND | Chester, MD | Self-Employed | Property Management | 1 | $100,000.00 | 2026-01-23 | 2026-01-23 |
-| 20 | `CHAUDHRY, FARRUKH` | IND | Monmouth Junction, NJ | Elite Neurophysiology | Managing Director | 1 | $100,000.00 | 2026-04-21 | 2026-04-21 |
-| 21 | `KHAN, UMAIR` | IND | Palo Alto, CA | Mentors Fund | Partner | 2 | $100,000.00 | 2026-03-09 | 2026-03-10 |
-| 22 | `NATHOO, AMIR` *(entry 2)* | IND | San Francisco, CA | Self-Employed | Investor | 1 | $100,000.00 | 2026-01-21 | 2026-01-21 |
-| 23 | `LC MEDIA` | ORG | Huntingdon Valley, PA | — | — | 1 | $92,055.00 | 2026-06-18 | 2026-06-18 |
-| 24 | `JUSTICE DEMOCRATS PAC` | PAC | Lancaster, PA | — | — | 1 | $50,000.00 | 2026-02-10 | 2026-02-10 |
-| 25 | `KHAWAJA, OMAR` *(entry 1)* | IND | Houston, TX | Law Offices of Omar Khawaja | Managing Attorney | 1 | $50,000.00 | 2026-04-17 | 2026-04-17 |
-| 26 | `ELKHOLY, WAEL` | IND | Belle Mead, NJ | Precision Pain & Spine Inst | Physician | 1 | $50,000.00 | 2026-04-28 | 2026-04-28 |
-| 27 | `MALIK, MUNEEZA` | IND | Upper Saddle River, NJ | Self-Employed | Real Estate Investor | 1 | $50,000.00 | 2026-07-29 | 2026-07-29 |
-| 28 | `BAIG, DR. NADEEM` | IND | East Brunswick, NJ | Allied Digestive Health | Gastroenterologist | 2 | $50,000.00 | 2026-04-20 | 2026-04-27 |
-| 29 | `[[YEBCOM LLC]]` | ORG | Clifton, NJ | — | — | 1 | $50,000.00 | 2026-07-17 | 2026-07-17 |
-| 30 | `OLSON, STEPHANIE` | IND | Palmetto, GA | We Are Rosie | Founder | 1 | $50,000.00 | 2026-03-05 | 2026-03-05 |
-| 31 | `KHAWAJA, OMAR` *(entry 2)* | IND | Houston, TX | Self-Employed | Attorney | 1 | $45,000.00 | 2026-08-03 | 2026-08-03 |
+| 4 | `FIG AND OLIVE ACTION` | IND | Wilmington, DE | — | — | 1 | $620,000.00 | 2026-07-22 | 2026-07-22 |
+| 5 | `AHMED, AFAQ` (operates professionally as Tariq Ahmed / Tariq Afaq Ahmed) | IND | New York, NY | Self-Employed | Software Engineer | 3 | $450,000.00 | 2026-02-17 | 2026-04-16 |
+| 6 | `MOKHTARZADA, IDRIS` | IND | Kensington, MD | Rocket Money | Co-Founder | 2 | $400,000.00 | 2026-02-19 | 2026-04-28 |
+| 7 | `QAYOUM, HINA` | IND | Fremont, CA | Google | Senior Software Engineer | 3 | $342,300.00 | 2026-02-12 | 2026-09-14 |
+| 8 | `KAHLON, HARMAN` | IND | Hillsborough, CA | AppLovin | Product Manager | 2 | $275,000.00 | 2026-02-11 | 2026-04-17 |
+| 9 | `MOKHTARZADA, HAROON` | IND | Potomac, MD | Rocket Money | Co-Founder | 1 | $250,000.00 | 2026-07-23 | 2026-07-23 |
+| 10 | `MIRZA, HAMMAD` | IND | Atherton, CA | YEBCOM LLC | Executive | 2 | $250,000.00 | 2026-02-23 | 2026-04-28 |
+| 11 | `SHAIKH, DANISH` | IND | Houston, TX | E&A | Managing Director | 2 | $200,000.00 | 2026-05-05 | 2026-09-21 |
+| 12 | `SALAMA, BOTHAINA` | IND | Los Altos, CA | N/A | Retired | 1 | $170,000.00 | 2026-09-18 | 2026-09-18 |
+| 13 | `HASAN, TALAT` | IND | Saratoga, CA | N/A | Retired | 3 | $168,000.00 | 2026-02-18 | 2026-08-26 |
+| 14 | `SALIM, SALMAN` | IND | Houston, TX | Self-Employed | Consultant | 2 | $150,000.00 | 2026-04-14 | 2026-05-01 |
+| 15 | `TARIQ, TALHA` | IND | Austin, TX | Self-Employed | Software Engineer | 4 | $140,000.00 | 2026-02-05 | 2026-08-05 |
+| 16 | `SHABAN, AMAN` | IND | Palos Hills, IL | Self-Employed | Business Owner | 1 | $100,000.00 | 2026-05-26 | 2026-05-26 |
+| 17 | `MOKHTARZADA, ZAKI` | IND | Bethesda, MD | Rocket Money | Executive | 1 | $100,000.00 | 2026-04-13 | 2026-04-13 |
+| 18 | `GHAZAL, FOUZIA` | IND | McKinney, TX | Self-Employed | Physician | 3 | $100,000.00 | 2026-04-21 | 2026-08-04 |
+| 19 | `KHAN, HISHAM` | IND | Plano, TX | Self-Employed | Business Owner | 1 | $100,000.00 | 2026-08-07 | 2026-08-07 |
+| 20 | `RAZA, ANEES` | IND | Orland Park, IL | Self-Employed | Physician | 3 | $90,000.00 | 2026-07-08 | 2026-09-23 |
+| 21 | `ABDULHADI, SAMI` | IND | Los Altos, CA | N/A | Retired | 2 | $80,000.00 | 2026-05-04 | 2026-08-07 |
+| 22 | `SHABAN, MOUSA` | IND | Oak Brook, IL | Self-Employed | Real Estate Investor | 1 | $60,000.00 | 2026-05-14 | 2026-05-14 |
+| 23 | `CHAUDHRY, SALMAN` | IND | Austin, TX | Self-Employed | Business Owner | 1 | $50,000.00 | 2026-05-14 | 2026-05-14 |
+| 24 | `ALTAF, OMAR` | IND | Houston, TX | E&A Holdings | Managing Director | 2 | $50,000.00 | 2026-05-01 | 2026-09-17 |
+| 25 | `JUSTICE DEMOCRATS PAC` | PAC | Washington, DC | — | — | 1 | $50,000.00 | 2026-02-12 | 2026-02-12 |
+| 26 | `SHABAN, HAMDI` | IND | Orland Park, IL | Self-Employed | Business Owner | 1 | $50,000.00 | 2026-05-01 | 2026-05-01 |
+| 27 | `FAROOQ, NASSER` | IND | Bloomfield Hills, MI | Self-Employed | Business Owner | 1 | $50,000.00 | 2026-04-30 | 2026-04-30 |
+| 28 | `MOURAD, MOUHANAD` | IND | Boca Raton, FL | Home Healthcare of So Fla | President | 1 | $50,000.00 | 2026-04-14 | 2026-04-14 |
+| 29 | `MAJZOUB, ABDELRAHMAN` | IND | Fort Lauderdale, FL | Self-Employed | Business Owner | 2 | $45,000.00 | 2026-07-08 | 2026-07-17 |
+| 30 | `QAZI, HAROON` | IND | New York, NY | Self-Employed | Software Engineer | 1 | $40,000.00 | 2026-04-16 | 2026-04-16 |
+| 31 | `KHAN, SALMAN` | IND | Houston, TX | E&A Holdings | Managing Director | 2 | $35,000.00 | 2026-05-01 | 2026-09-23 |
 | 32 | `AFTAB, ATIYA` | IND | Piscataway, NJ | N/A | Retired | 1 | $30,000.00 | 2026-05-01 | 2026-05-01 |
 | 33 | `JAVED, MUHAMMAD TAHIR` | IND | Beaumont, TX | Riceland Healthcare | Founder | 1 | $25,000.00 | 2026-07-15 | 2026-07-15 |
 | 34 | `NAGUIB, HATEM` | IND | La Jolla, CA | Sysdig | CEO | 1 | $25,000.00 | 2026-09-28 | 2026-09-28 |
