@@ -21,33 +21,30 @@ tags:
 
 * ***[[Brownback v. AppLovin]] Corporation*** (`N.D. Cal. Case No. 4:25-cv-02772`, filed March 24, 2025): Federal securities class action under the Securities Exchange Act (`15 U.S.C. § 78m(a)`), assigned to Judge Haywood S. Gilliam, Jr. and referred to Magistrate Judge Virginia K. Demarchi, naming [[AppLovin]] Corporation and CEO Adam Foroughi. Court orders entered July 10, 2025 (`ECF No. 46`), January 23, 2026 (`ECF No. 81`), and March 2, 2026 (`ECF No. 91`) scheduled hearings on Defendants' Motion to Dismiss (`ECF No. 71`) and Lead Plaintiffs' Motion to Supplement (`ECF No. 76`) for April 23, 2026.
 * ***Sara Ochoa v. Zeroo Gravity Games LLC / [[AppLovin]] Corp.*** (`C.D. Cal. Case No. 2:22-cv-05896`, filed August 19, 2022; terminated October 1, 2025): Consumer fraud class action before Judge George H. Wu (`ECF No. 87`, class settlement approval).
+* ***[[People v. AppLovin Corporation]]*** (`People of the State of California v. AppLovin Corporation`, San Diego County Superior Court, filed October 5, 2026): Civil enforcement complaint brought by San Diego County Counsel Damon M. Brown / Consumer Fairness and Public Protection Unit, with outside counsel Bernstein Litowitz Berger & Grossmann LLP and Bishop Partnoy LLP, under Cal. Bus. & Prof. Code §§ 17200 et seq. and 17500 et seq. alleging [[AppLovin]] bypassed parental controls, removed a COPPA flag in SDK v13.0.0, collected children's data, and served adult/inappropriate ads in kids' games, seeking injunctive relief, restitution, and civil penalties up to $2,500 per violation. *(Documentary boundary: allegations remain unproven civil claims, and neither [[Mohammad Waqas Javed]] nor [[Omer Hasan]] is a named defendant.)*
 
 ### 1.3 Bifurcated Wilmington Entities: `[[Fig and Olive Action]]` & `[[Fig and Olive Action PAC]]` (`C00932715`)
 
-| Entity Name | Legal / FEC Status | Registration & Address | Financial Activity (2026) |
-| :--- | :--- | :--- | :--- |
-| **[[Fig and Olive Action]]** | Unincorporated / Non-PAC Organizational Donor (`ORG`) | Domiciled in **Wilmington, DE**; `0` NY DOS corporate hits; `0` SEC EDGAR hits | Transferred **$620,000.00** into [[index|American Priorities PAC]] (`C00932723`) across 2 tranches (`2026-07-13` and `2026-07-17`) — **#4 overall funder** |
-| **[[Fig and Olive Action PAC]]** (`C00932715`) | Active Nonqualified Membership Organization PAC (FEC Form 1 Doc `#202601029793901994`) | Registered **2026-01-02** (same day as `C00932723`) at **`1401 Pennsylvania Ave, Ste 105, Wilmington, DE 19806`**; Treasurer: **[[Mohammad Waqas Javed]]** | Through `2026-09-30`: **$25,048.00** receipts (`$25,000` individual incl. `$5,000` from Javed + `$48` offsets); **$18,982.86** disbursements (`$17,866.36` to 14 candidates + `$1,116.50` operating); **$0.00** IE; **$6,065.14** COH |
-
-* **Verified Candidate Disbursements by `[[Fig and Olive Action PAC]]` (`C00932715`):**
-  * **Justin J. Pearson** (D, TN-09): `$1,644.00`
-  * **Darializa Avila Chevalier** (D, NY-13): `$1,644.00`
-  * **Mai Vang** (D, CA-07): `$1,644.00`
-  * **Melat Kiros** (D, CO-01): `$1,644.00`
-  * **Delia Ramirez** (D, IL-03): `$1,644.00`
-  * **Analilia Mejia** (D, NJ-11): `$1,310.00`
-  * **Summer Lee** (D, PA-12): `$1,254.00`
-  * **Ayanna Pressley** (D, MA-07): `$1,254.00`
-  * **Abdul El-Sayed** (D, MI-Sen): `$920.00`
-  * *5 Additional Democratic Federal Candidates (Combined):* `$5,508.36`
-* **Disambiguation Note:** Verified unrelated to Mason, Ohio 501(c)(3) charity `Al-tin W Al-zaytoon- The Fig And Olive Project Inc` (`EIN 99-3775058`) and unrelated Brooklyn retail LLCs (`Fig and Olive Apparel, LLC` and `Fig and Olive Mini Market LLC`).
-
-### 1.4 Corporate Registry Verification Summary (`Showcase Commerce`, `[[Fig and Olive Action]]`, `Yebcom LLC`)
-
-* **`SHOWCASE COMMERCE INC.`:** `0` active matches in NY Department of State (`data.ny.gov`); `0` SEC EDGAR Form D filings.
-* **`[[YEBCOM LLC]]` (`$50,000.00` Donor on `2026-07-17`):**
-  * **New Jersey Formation / Licensing:** Contractor license issued **June 22, 2026** at `600 Getty Ave, Clifton, NJ`.
-  * **New York Foreign Qualification (`NY DOS ID: 8025078`):** Qualified as an active Foreign Limited Liability Company in New York County on **August 18, 2026**—32 days after its `$50,000.00` contribution to [[index|American Priorities PAC]]—listing process service address `50 E. Ridgewood Avenue, Ridgewood, NJ`.
-  * **Federal Filings:** `0` SEC EDGAR filings; `0` IRS exempt organization hits.
+* **Same-Day, Same-Suite Formation:** On **January 2, 2026**, Javed registered **[[Fig and Olive Action PAC]] (`C00932715`)** at `1401 Pennsylvania Ave, Ste 105, Wilmington, DE 19806`—the **exact same date and suite** as [[index|American Priorities PAC]] (`C00932723`).
+* **2026 Financial Summary (through 2026-11-23):** **$25,048.00** total receipts (`$25,000.00` itemized); **$18,998.36** total disbursements (`$17,866.36` to 14 federal candidates + `$1,132.00` operating expenses); **$0.00** independent expenditures; **$6,049.64** ending cash on hand.
+* **The $620,000.00 Non-PAC Transfer (`[[Fig and Olive Action]]`):** Distinct from the federal PAC (`C00932715`), a separate entity recorded as **[[Fig and Olive Action]]** (`1401 Pennsylvania Ave, Ste 105, Wilmington, DE 19806`) transferred **$620,000.00** directly to [[index|American Priorities PAC]] (`C00932723`) on **July 22, 2026** (`Line 11AI` individual/entity contribution).
+* **Delaware Registry & IRS Verification:**
+  * Delaware Division of Corporations records show **YEBCOM, LLC** (`File No. 10200668`, formed May 8, 2025) and **Showcase Commerce Inc.** (`File No. 7635982`, formed September 27, 2019).
+  * In the IRS Exempt Organization Business Master File (EO BMF) and IRS Form 990-N / 8871 / 8872 records, **no separate 501(c)(4) or IRC § 527 entity named "Fig and Olive Action" appears** outside the FEC-registered `[[Fig and Olive Action PAC]]` (`C00932715`).
+* **[[Fig and Olive Action PAC]] (`C00932715`) Federal Candidate Recipients (2026):**
+  * **Nida Allam (NC-04):** `$1,000.00` (`2026-02-23`)
+  * **Abdul El-Sayed (MI Senate):** `$1,000.00` (`2026-01-30`)
+  * **Claire Valdez (NY-07):** `$1,000.00` (`2026-02-23`)
+  * **Justin Pearson (TN-09):** `$1,000.00` (`2026-02-23`)
+  * **Junaid Ahmed (IL-08):** `$1,000.00` (`2026-02-23`)
+  * **Daniel Biss (IL-09):** `$1,000.00` (`2026-02-23`)
+  * **Graham Platner (ME Senate):** `$1,000.00` (`2026-02-23`)
+  * **Brad Lander (NY-10):** `$1,000.00` (`2026-02-23`)
+  * **Donavan McKinney (MI-13):** `$1,000.00` (`2026-02-23`)
+  * **Mai Vang (CA-07):** `$1,000.00` (`2026-02-23`)
+  * **Peggy Flanagan (MN Senate):** `$1,000.00` (`2026-02-23`)
+  * **Summer Lee (PA-12):** `$1,000.00` (`2026-02-23`)
+  * **Emily Randall (WA-06):** `$1,000.00` (`2026-02-23`)
+  * **Unresolved Refund / Offset Check:** `$2,000.00` net contribution activity across `H6IL08` / `S6ME` / primary cycle adjustments (`$15,000.00` total candidate disbursements reported through Q3).
 
 ---
