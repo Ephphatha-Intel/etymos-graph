@@ -7,13 +7,18 @@ tags:
 
 # Open-Source Intelligence (OSINT) Dossier: [[index|American Priorities PAC]] PAC (`C00932723`)
 
-**Prepared:** November 30, 2026  
-**Primary Target:** [[index|American Priorities PAC]] (`FEC ID: C00932723`)  
-**Committee Type:** Independent Expenditure-Only Committee (Super PAC)  
-**Registration Date:** January 2, 2026  
-**Registered Address:** `1401 Pennsylvania Ave, Ste 105, Wilmington, DE 19806`  
-**Treasurer:** Mark Hanna  
-**2026 Itemized Non-Memo Receipts:** **$7,724,833.12** (83 transactions across 56 contributor rows / 54 distinct donors)
+**Prepared:** November 30, 2026
+**Primary Target:** [[index|American Priorities PAC]] (`FEC ID: C00932723`)
+**Committee Type:** Independent Expenditure-Only Committee (Super PAC)
+**Registration Date:** January 2, 2026
+**Registered Address:** `1401 Pennsylvania Ave, Ste 105, Wilmington, DE 19806`
+**Treasurer:** Mark Hanna
+**2026 Itemized Non-Memo Receipts:** **$7,724,833.12** (83 transactions across 56 contributor rows / 54 distinct donors — Q3 snapshot through Sept. 30, 2026)
+
+> [!info] Post-General FEC Filing Update (Logged Dec 18, 2026; Coverage Jan 2 – Nov 23, 2026)
+> - **American Priorities (`C00932723`):** **$8,387,777.43** Total Gross Receipts ($8,200,110.83 itemized individual, $50,000.00 other committees, $132,206.60 operating offsets, $5,460.00 unitemized small-dollar [0.0651%]); **$8,373,621.29** Total Disbursements ($8,100,667.58 independent expenditures, $183,249.22 individual contribution refunds, $89,704.49 operating expenses); **$14,156.14** Ending Cash on Hand.
+> - **Fig and Olive Action PAC (`C00932715`):** **$25,048.00** Total Receipts (unchanged); **$18,998.36** Total Disbursements ($17,866.36 to 14 candidates + $1,132.00 operating; $0.00 IE); **$6,049.64** Ending Cash on Hand.
+> - *Note:* The 56-row / $7,724,833.12 itemized donor ledger reflects the Q3 snapshot through Sept. 30, 2026.
 
 ---
 
@@ -32,4 +37,4 @@ tags:
 - **People:** [[Mohammad Waqas Javed]] · [[Omer Hasan]] · [[Hussain Mahrouq]] · [[Bothaina Salama]] · [[Nida Allam]] · [[Mark Hanna]] · [[Hannah Fertig]]
 - **PACs & Conduits:** [[Fig and Olive Action]] · [[Fig and Olive Action PAC]] · [[Showcase Commerce Inc.]] · [[YEBCOM LLC]] · [[Justice Democrats PAC]] · [[New Yorkers for Lower Costs]]
 - **Corporations & Vendors:** [[AppLovin]] · [[LC Media]] · [[SpeakEasy Political]] · [[Amalgamated Bank]]
-- **Litigation & Registries:** [[Brownback v. AppLovin]] · [[Texas Ethics Commission]]
+- **Litigation & Registries:** [[Brownback v. AppLovin]] · [[Texas Ethics Commission]] · [[People v. AppLovin Corporation]]
